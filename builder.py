@@ -113,6 +113,9 @@ def build_new_csv():
         "rank": ranks[filter],
         "authors": authors[filter],
     })
+    # only run below if also dropping authors
+    # out = out.drop_duplicates(subset=["sci_name"], keep="first").drop(columns=["sci_name"]) # using easy drop duplicates
+
     out.to_csv("species.csv", index=False)
 
 #build_new_csv()
