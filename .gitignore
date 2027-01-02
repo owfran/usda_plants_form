@@ -1,6 +1,8 @@
 # Project data files
 NameUsage.csv
 VernacularName.csv
+testing.py
+*.csv
 
 # Python bytecode and cache
 __pycache__/
